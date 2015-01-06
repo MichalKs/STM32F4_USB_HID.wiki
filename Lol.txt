@@ -1,0 +1,7 @@
+Content-Type: text/x-zim-wiki
+Wiki-Format: zim 0.4
+Creation-Date: 2015-01-06T22:12:59+01:00
+
+====== Lol ======
+Created wtorek 06 styczeń 2015
+
